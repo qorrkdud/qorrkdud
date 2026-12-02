@@ -20,7 +20,7 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://qorrkdud.github.io"><img src="assets/portfolio-thumb.svg" width="100%"/></a>
+<a href="https://qorrkdud.github.io"><img src="assets/portfolio-thumb-sage.svg" width="100%"/></a>
 <h3>AI 콘텐츠 마케터 포트폴리오</h3>
 <p>뷰티 카드뉴스·캐러셀 자동화, AI 광고 영상, 브랜드 분석 리포트를 모은 포트폴리오 사이트</p>
 <img src="https://img.shields.io/badge/HTML-6E8466?style=flat-square&logo=html5&logoColor=white"/>

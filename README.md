@@ -24,7 +24,6 @@
 | 💧 메노킨 | [국내마케팅 인턴 포트폴리오](https://qorrkdud.github.io/works/claude/menokin-portfolio/index.html) |
 | 🔢 넘버즈인 | [AI 광고 영상 제작 포트폴리오](https://qorrkdud.github.io/works/numbuzin/portfolio.html) |
 
-아비브 · 허스텔러 · 휩드 · 넘버즈인 · 메노킨 · 리얼베리어 · 브링그린
 
 ### 작업한 브랜드
 아비브 · 허스텔러 · 휩드 · 넘버즈인 · 메노킨 · 리얼베리어 · 브링그린

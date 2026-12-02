@@ -94,12 +94,48 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 
 ## Presentations
 
-<a href="https://qorrkdud.github.io/works/claude/abib-briefing-deck/index.html"><img src="https://img.shields.io/badge/%EC%95%84%EB%B9%84%EB%B8%8C-%EC%96%B4%EC%84%B1%EC%B4%88%20%EA%B4%91%EA%B3%A0%20%EB%B8%8C%EB%A6%AC%ED%95%91%20%EB%B0%9C%ED%91%9C-6E8466?style=for-the-badge"/></a>
-<a href="https://qorrkdud.github.io/works/claude/hersteller-essence-deck/index.html"><img src="https://img.shields.io/badge/%ED%97%88%EC%8A%A4%ED%85%94%EB%9F%AC-%EC%97%90%EC%84%BC%EC%8A%A4%20%EB%B0%9C%ED%91%9C-6E8466?style=for-the-badge"/></a>
-<a href="https://qorrkdud.github.io/works/hersteller/site/slides.html"><img src="https://img.shields.io/badge/%ED%97%88%EC%8A%A4%ED%85%94%EB%9F%AC-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-6E8466?style=for-the-badge"/></a>
-
-<a href="https://qorrkdud.github.io/works/slides/abib-blueprint.png"><img src="https://qorrkdud.github.io/works/slides/abib-blueprint.png" width="48%"/></a>
-<a href="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png"><img src="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png" width="48%"/></a>
+<table>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/claude/abib-briefing-deck/index.html"><img src="assets/deck-abib.svg" width="100%"/></a>
+<h3>아비브 어성초 광고 브리핑 발표</h3><p>경쟁사 어성초 광고를 매일 모으는 아침 브리핑과 릴스 A/B 결과 (13장)</p>
+<img src="https://img.shields.io/badge/Ad%20Research-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Briefing%20Loop-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/claude/abib-briefing-deck/index.html"><img src="https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/claude/hersteller-essence-deck/index.html"><img src="assets/deck-hersteller.svg" width="100%"/></a>
+<h3>허스텔러 트리트먼트 에센스 발표</h3><p>리뷰 753건 분석 기반 시딩·SNS 운영 기획</p>
+<img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Seeding-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/claude/hersteller-essence-deck/index.html"><img src="https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/hersteller/site/slides.html"><img src="assets/deck-hersteller-slides.svg" width="100%"/></a>
+<h3>허스텔러 포트폴리오 슬라이드</h3><p>마케팅 인턴 포트폴리오를 발표용 슬라이드로 정리</p>
+<img src="https://img.shields.io/badge/Slides-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Carousel-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/hersteller/site/slides.html"><img src="https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/slides/abib-blueprint.png"><img src="https://qorrkdud.github.io/works/slides/abib-blueprint.png" width="100%"/></a>
+<h3>아비브 브리핑 설계도</h3><p>입력 → 처리 → 출력 한 장 요약, AI와 사람이 판단하는 곳</p>
+<img src="https://img.shields.io/badge/Blueprint-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/slides/abib-blueprint.png"><img src="https://img.shields.io/badge/%ED%81%AC%EA%B2%8C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png"><img src="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png" width="100%"/></a>
+<h3>허스텔러 에센스 설계도</h3><p>리뷰 분석부터 시안 검수까지 한 장 요약</p>
+<img src="https://img.shields.io/badge/Blueprint-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png"><img src="https://img.shields.io/badge/%ED%81%AC%EA%B2%8C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
+</td>
+<td></td>
+</tr>
+</table>
 
 ## Tech Stack
 

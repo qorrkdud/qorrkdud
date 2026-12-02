@@ -92,6 +92,15 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </tr>
 </table>
 
+## Presentations
+
+<a href="https://qorrkdud.github.io/works/claude/abib-briefing-deck/index.html"><img src="https://img.shields.io/badge/%EC%95%84%EB%B9%84%EB%B8%8C-%EC%96%B4%EC%84%B1%EC%B4%88%20%EA%B4%91%EA%B3%A0%20%EB%B8%8C%EB%A6%AC%ED%95%91%20%EB%B0%9C%ED%91%9C-6E8466?style=for-the-badge"/></a>
+<a href="https://qorrkdud.github.io/works/claude/hersteller-essence-deck/index.html"><img src="https://img.shields.io/badge/%ED%97%88%EC%8A%A4%ED%85%94%EB%9F%AC-%EC%97%90%EC%84%BC%EC%8A%A4%20%EB%B0%9C%ED%91%9C-6E8466?style=for-the-badge"/></a>
+<a href="https://qorrkdud.github.io/works/hersteller/site/slides.html"><img src="https://img.shields.io/badge/%ED%97%88%EC%8A%A4%ED%85%94%EB%9F%AC-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C-6E8466?style=for-the-badge"/></a>
+
+<a href="https://qorrkdud.github.io/works/slides/abib-blueprint.png"><img src="https://qorrkdud.github.io/works/slides/abib-blueprint.png" width="48%"/></a>
+<a href="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png"><img src="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png" width="48%"/></a>
+
 ## Tech Stack
 
 <b>Language</b><br/>

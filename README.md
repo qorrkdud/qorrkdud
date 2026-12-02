@@ -115,13 +115,13 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 
 ## GitHub Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=qorrkdud&show_icons=true&hide_border=true&bg_color=F7F6F0&title_color=6E8466&icon_color=6E8466&text_color=232722"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qorrkdud&layout=compact&hide_border=true&bg_color=F7F6F0&title_color=6E8466&text_color=232722"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=qorrkdud&theme=default"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=qorrkdud&theme=default"/>
 <br/>
 <img src="https://streak-stats.demolab.com?user=qorrkdud&hide_border=true&background=F7F6F0&ring=6E8466&fire=6E8466&currStreakLabel=6E8466&sideLabels=232722&currStreakNum=232722&sideNums=232722&dates=5C6259"/>
 
 <br/><br/>
-<img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fqorrkdud&count_bg=%236E8466&title_bg=%232F3F2B&title=visitors&edge_flat=false"/>
+<img src="https://komarev.com/ghpvc/?username=qorrkdud&color=6E8466&style=for-the-badge&label=VISITORS"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F3F2B,100:6E8466&height=120&section=footer" width="100%"/>
 

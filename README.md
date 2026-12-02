@@ -104,21 +104,6 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 <a href="https://qorrkdud.github.io/works/claude/abib-briefing-deck/index.html"><img src="https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
 </td>
 <td align="center" width="50%" valign="top">
-<a href="https://qorrkdud.github.io/works/claude/hersteller-essence-deck/index.html"><img src="assets/deck-hersteller.svg" width="100%"/></a>
-<h3>허스텔러 트리트먼트 에센스 발표</h3><p>리뷰 753건 분석 기반 시딩·SNS 운영 기획</p>
-<img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Seeding-6E8466?style=flat-square"/>
-<br/><br/>
-<a href="https://qorrkdud.github.io/works/claude/hersteller-essence-deck/index.html"><img src="https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
-</td>
-</tr><tr>
-<td align="center" width="50%" valign="top">
-<a href="https://qorrkdud.github.io/works/hersteller/site/slides.html"><img src="assets/deck-hersteller-slides.svg" width="100%"/></a>
-<h3>허스텔러 포트폴리오 슬라이드</h3><p>마케팅 인턴 포트폴리오를 발표용 슬라이드로 정리</p>
-<img src="https://img.shields.io/badge/Slides-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Carousel-6E8466?style=flat-square"/>
-<br/><br/>
-<a href="https://qorrkdud.github.io/works/hersteller/site/slides.html"><img src="https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
-</td>
-<td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/works/slides/abib-blueprint.png"><img src="https://qorrkdud.github.io/works/slides/abib-blueprint.png" width="100%"/></a>
 <h3>아비브 브리핑 설계도</h3><p>입력 → 처리 → 출력 한 장 요약, AI와 사람이 판단하는 곳</p>
 <img src="https://img.shields.io/badge/Blueprint-6E8466?style=flat-square"/>

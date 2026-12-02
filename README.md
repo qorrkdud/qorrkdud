@@ -110,15 +110,6 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/slides/abib-blueprint.png"><img src="https://img.shields.io/badge/%ED%81%AC%EA%B2%8C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
 </td>
-</tr><tr>
-<td align="center" width="50%" valign="top">
-<a href="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png"><img src="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png" width="100%"/></a>
-<h3>허스텔러 에센스 설계도</h3><p>리뷰 분석부터 시안 검수까지 한 장 요약</p>
-<img src="https://img.shields.io/badge/Blueprint-6E8466?style=flat-square"/>
-<br/><br/>
-<a href="https://qorrkdud.github.io/works/slides/hersteller-blueprint.png"><img src="https://img.shields.io/badge/%ED%81%AC%EA%B2%8C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
-</td>
-<td></td>
 </tr>
 </table>
 

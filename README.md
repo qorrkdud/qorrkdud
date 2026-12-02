@@ -19,28 +19,76 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 
 <table>
 <tr>
-<td align="center" width="50%">
-<a href="https://qorrkdud.github.io"><img src="assets/portfolio-thumb-sage.svg" width="100%"/></a>
-<h3>AI 콘텐츠 마케터 포트폴리오</h3>
-<p>뷰티 카드뉴스·캐러셀 자동화, AI 광고 영상, 브랜드 분석 리포트를 모은 포트폴리오 사이트</p>
-<img src="https://img.shields.io/badge/HTML-6E8466?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub%20Pages-6E8466?style=flat-square&logo=githubpages&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square&logo=anthropic&logoColor=white"/>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io"><img src="assets/portfolio-thumb-sage.svg" height="220"/></a>
+<h3>AI 콘텐츠 마케터 포트폴리오</h3><p>모든 작업물을 모은 포트폴리오 사이트</p>
+<img src="https://img.shields.io/badge/HTML-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/GitHub%20Pages-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://github.com/qorrkdud/qorrkdud.github.io"><img src="https://img.shields.io/badge/Repo-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://qorrkdud.github.io"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-<td align="center" width="50%">
-<h3>브랜드별 상세 포트폴리오</h3>
-<p>
-<a href="https://qorrkdud.github.io/works/abib/portfolio.html">아비브</a> ·
-<a href="https://qorrkdud.github.io/works/hersteller/site/index.html">허스텔러</a> ·
-<a href="https://qorrkdud.github.io/works/whipped/portfolio.html">휩드</a> ·
-<a href="https://qorrkdud.github.io/works/claude/menokin-portfolio/index.html">메노킨</a> ·
-<a href="https://qorrkdud.github.io/works/numbuzin/portfolio.html">넘버즈인</a>
-</p>
-<p>캐러셀 자동화 · 리뷰 753건 분석 · 경쟁 광고 비교 · AI 광고 영상 A/B</p>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/#cardnews"><img src="https://qorrkdud.github.io/works/cardnews/2026-12-02_01_cover.png" height="220"/></a>
+<h3>뷰티 카드뉴스 자동 생성 봇</h3><p>소재 수집 → 페르소나 주제 선정 → 문구 → 카드 렌더링 자동화, 카드 25장</p>
+<img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/PowerShell-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/HTML%20Template-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/cardnews-bot"><img src="https://img.shields.io/badge/Repo-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://qorrkdud.github.io/#cardnews"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/#carousel"><img src="https://qorrkdud.github.io/works/carousel/01_cover_A.png" height="220"/></a>
+<h3>아비브 캐러셀 자동화</h3><p>제품명만 넣으면 표지 A/B·본문·영상 프롬프트 생성, 어성초 광고 브리핑 루프</p>
+<img src="https://img.shields.io/badge/Claude%20Code%20Skill-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/A%2FB%20Test-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/abib/portfolio.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/#hersteller"><img src="https://qorrkdud.github.io/works/hersteller/carousel/01_cover_A.png" height="220"/></a>
+<h3>허스텔러 마케팅 콘텐츠</h3><p>리뷰 753건 분석으로 찾은 "속건조" 메시지, 시딩 패키지, 훅 A/B 영상</p>
+<img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Seeding-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20Video-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/hersteller/site/index.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/#whipped"><img src="https://qorrkdud.github.io/works/hersteller/site/assets/whip_a_poster.jpg" height="220"/></a>
+<h3>휩드 분석·릴스 기획</h3><p>페르소나·CJM, 광고 10편 비교, 상세페이지 분석 → 숏폼 A/B 기획</p>
+<img src="https://img.shields.io/badge/Persona%20%26%20CJM-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Ad%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Short--form-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/whipped/portfolio.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/#numbuzin"><img src="https://qorrkdud.github.io/works/hersteller/site/assets/nz_a_poster.jpg" height="220"/></a>
+<h3>넘버즈인 AI 광고 영상</h3><p>촬영 없이 AI로 만든 세럼 제형 클로즈업 A/B</p>
+<img src="https://img.shields.io/badge/AI%20Video-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/A%2FB%20Test-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/numbuzin/portfolio.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/#menokin"><img src="assets/menokin.svg" height="220"/></a>
+<h3>메노킨 페르소나 영상</h3><p>타깃 고객의 하루를 AI 영상으로, 버블팩 경쟁 광고 브리핑</p>
+<img src="https://img.shields.io/badge/Persona-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20Video-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/CapCut-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/claude/menokin-portfolio/index.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/#claude"><img src="assets/reports.svg" height="220"/></a>
+<h3>기획·분석 리포트 13종</h3><p>리얼베리어 홈쇼핑 전략, 성수동 팝업 시장 보고서, 브링그린 페르소나 등</p>
+<img src="https://img.shields.io/badge/Claude-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Research-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Strategy-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/#claude"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/qorrkdud/alternativestereo-sponsored-content"><img src="assets/alternativestereo.svg" height="220"/></a>
+<h3>얼터너티브스테레오 협찬 콘텐츠</h3><p>레퍼런스 13건 분석, 협찬 리뷰 가이드, 블로그 원고·디자인 페이지</p>
+<img src="https://img.shields.io/badge/Blog-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Instagram-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/TikTok-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/alternativestereo-sponsored-content"><img src="https://img.shields.io/badge/Repo-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+</td>
+<td></td>
 </tr>
 </table>
 

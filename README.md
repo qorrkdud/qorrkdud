@@ -98,8 +98,8 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 <tr>
 <td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/works/claude/abib-briefing-deck/index.html"><img src="assets/deck-abib.svg" width="100%"/></a>
-<h3>아비브 어성초 광고 브리핑 발표</h3><p>경쟁사 어성초 광고를 매일 모으는 아침 브리핑과 릴스 A/B 결과 (13장)</p>
-<img src="https://img.shields.io/badge/Ad%20Research-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Briefing%20Loop-6E8466?style=flat-square"/>
+<h3>아비브 어성초 광고 브리핑 발표</h3><p>경쟁사 광고를 매일 아침 AI가 정리하는 브리핑 · 시연 영상 · 13번 실행 결과 (10장)<br/>"조사는 자동으로, 판단은 사람이"</p>
+<img src="https://img.shields.io/badge/Ad%20Research-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Briefing%20Loop-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Demo%20Video-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/claude/abib-briefing-deck/index.html"><img src="https://img.shields.io/badge/%EB%B0%9C%ED%91%9C%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=googleslides&logoColor=white"/></a>
 </td>

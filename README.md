@@ -125,13 +125,6 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 <b>Tools</b><br/>
 <img src="https://skillicons.dev/icons?i=github,git,powershell&theme=light"/>
 
-## GitHub Stats
-
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=qorrkdud&theme=default"/>
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=qorrkdud&theme=default"/>
-<br/>
-<img src="https://streak-stats.demolab.com?user=qorrkdud&hide_border=true&background=F7F6F0&ring=6E8466&fire=6E8466&currStreakLabel=6E8466&sideLabels=232722&currStreakNum=232722&sideNums=232722&dates=5C6259"/>
-
 <br/><br/>
 <img src="https://komarev.com/ghpvc/?username=qorrkdud&color=6E8466&style=for-the-badge&label=VISITORS"/>
 

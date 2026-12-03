@@ -113,6 +113,54 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </tr>
 </table>
 
+<div align="left">
+
+<img src="assets/section-skills.svg" alt="04 CLAUDE CODE SKILLS"/>
+
+### 클로드 코드 스킬
+
+직접 만든 스킬을 종류별로 모았습니다. 종류를 눌러 펼쳐 보세요. 전체 안내는 <a href="https://github.com/qorrkdud/cardnews-bot/tree/main/skills">스킬 폴더</a>에 있습니다.
+
+<details>
+<summary><b>콘텐츠 제작 · 캐러셀</b>&nbsp; (3)</summary>
+<br/>
+
+| 스킬 | 하는 일 |
+|---|---|
+| [`abib-carousel`](https://github.com/qorrkdud/cardnews-bot/blob/main/skills/abib-carousel/SKILL.md) | 아비브 제품명이나 사진만 넣으면 인스타그램 캐러셀(표지 A/B + 본문)과 영상 프롬프트 생성 |
+| [`hersteller-carousel`](https://github.com/qorrkdud/cardnews-bot/blob/main/skills/hersteller-carousel/SKILL.md) | 같은 흐름으로 허스텔러 제품 캐러셀 제작 |
+| [`lensme-carousel`](https://github.com/qorrkdud/cardnews-bot/blob/main/skills/lensme-carousel/SKILL.md) | 같은 흐름으로 렌즈미 제품 캐러셀 제작 |
+
+</details>
+
+<details>
+<summary><b>기획 · 리서치</b>&nbsp; (2)</summary>
+<br/>
+
+| 스킬 | 하는 일 |
+|---|---|
+| [`persona-cjm`](https://github.com/qorrkdud/cardnews-bot/blob/main/skills/persona-cjm/SKILL.md) | 브랜드·상품·타깃·상황 4칸만 바꿔 5-Whys 페르소나 → 6단계 고객여정지도(CJM) → 숏폼·팝업·투어 기획서 |
+| [`persona-analysis`](https://github.com/qorrkdud/cardnews-bot/blob/main/skills/persona-analysis/SKILL.md) | 카드뉴스 독자(20~30대 뷰티 초보) 페르소나 정리, 후보 소식·문구가 눈높이에 맞는지 점검 |
+
+</details>
+
+<details>
+<summary><b>자동 실행 · 스케줄</b>&nbsp; (스킬은 아니고 함께 쓰는 장치)</summary>
+<br/>
+
+| 장치 | 하는 일 |
+|---|---|
+| [`morning.bat`](https://github.com/qorrkdud/cardnews-bot/blob/main/morning.bat) | 아침에 뷰티 소식 수집 → 채점 → 오늘의 추천 후보 정리 |
+| [`make.bat`](https://github.com/qorrkdud/cardnews-bot/blob/main/make.bat) | 후보 선택 → 원문 보관 → 문구 확인 → 카드 이미지 렌더링 |
+| [`auto_push.ps1`](https://github.com/qorrkdud/cardnews-bot/blob/main/auto_push.ps1) | 윈도우 작업 스케줄러로 매일 밤 작업물·스킬을 GitHub에 자동 업로드 |
+
+</details>
+
+<br/>
+<img src="https://img.shields.io/badge/Claude%20Code-2F3F2B?style=flat-square&logo=anthropic&logoColor=white"/> <img src="https://img.shields.io/badge/%EC%8A%A4%ED%82%AC-2F3F2B?style=flat-square"/> <img src="https://img.shields.io/badge/%EC%9E%90%EB%8F%99%ED%99%94-2F3F2B?style=flat-square"/>
+
+</div>
+
 ## Tech Stack
 
 <b>Language</b><br/>

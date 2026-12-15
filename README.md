@@ -19,18 +19,8 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 
 <table>
 <tr>
-<td align="center" colspan="2" valign="top">
-<a href="https://qorrkdud.github.io/qorrkdud/sensel-portfolio/"><img src="assets/sensel.svg" height="220"/></a>
-<h3>센슬 콘텐츠 마케터 지원 포트폴리오</h3><p>타임 블러쉬 리뷰 1,463개 분석 → 고객 3유형 → 숏폼·Meta 광고·캐러셀 시안 14개와 런칭 일정</p>
-<img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Short--form-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Meta%20Ads-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/GitHub%20Pages-6E8466?style=flat-square"/>
-<br/><br/>
-<a href="https://github.com/qorrkdud/qorrkdud/tree/main/sensel-portfolio"><img src="https://img.shields.io/badge/Repo-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://qorrkdud.github.io/qorrkdud/sensel-portfolio/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-</td>
-</tr>
-<tr>
 <td align="center" width="50%" valign="top">
-<a href="https://qorrkdud.github.io"><img src="assets/portfolio-thumb-sage.svg" height="220"/></a>
+<a href="https://qorrkdud.github.io"><img src="assets/portfolio-thumb.svg" height="220"/></a>
 <h3>콘텐츠 마케터 포트폴리오</h3><p>모든 작업물을 모은 포트폴리오 사이트</p>
 <img src="https://img.shields.io/badge/HTML-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/GitHub%20Pages-6E8466?style=flat-square"/>
 <br/><br/>

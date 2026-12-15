@@ -9,7 +9,7 @@
   <circle cx="700" cy="70" r="130" fill="#F7F6F0" opacity=".08"/>
   <circle cx="760" cy="380" r="90" fill="#F7F6F0" opacity=".06"/>
   <text x="56" y="92" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="20" font-weight="700" fill="#DCE6D5" letter-spacing="3">PORTFOLIO SITE</text>
-  <text x="56" y="168" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="50" font-weight="800" fill="#F7F6F0">AI 콘텐츠 마케터</text>
+  <text x="56" y="168" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="50" font-weight="800" fill="#F7F6F0">콘텐츠 마케터</text>
   <text x="56" y="232" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="50" font-weight="800" fill="#F7F6F0">포트폴리오</text>
   <text x="56" y="282" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="21" fill="#EEF3EA">카드뉴스·캐러셀 자동화 · AI 광고 영상 · 브랜드 분석</text>
   <g font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#2F3F2B">

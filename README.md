@@ -14,6 +14,7 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 <a href="https://qorrkdud.github.io"><img src="https://img.shields.io/badge/Portfolio-6E8466?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 <a href="mailto:qorrkdud89@gmail.com"><img src="https://img.shields.io/badge/Email-6E8466?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/%EA%B0%80%EC%98%81-%EB%B0%B1-143a0344a"><img src="https://img.shields.io/badge/LinkedIn-6E8466?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.instagram.com/weekly.beauty.recipe/"><img src="https://img.shields.io/badge/Instagram-6E8466?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @weekly.beauty.recipe"/></a>
 
 ## Projects
 

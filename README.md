@@ -144,13 +144,14 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </details>
 
 <details>
-<summary><b>기획 · 리서치</b>&nbsp; (2)</summary>
+<summary><b>기획 · 리서치 · 시딩</b>&nbsp; (3)</summary>
 <br/>
 
 | 스킬 | 하는 일 |
 |---|---|
 | [`persona-cjm`](https://github.com/qorrkdud/cardnews-bot/blob/main/skills/persona-cjm/SKILL.md) | 브랜드·상품·타깃·상황 4칸만 바꿔 5-Whys 페르소나 → 6단계 고객여정지도(CJM) → 숏폼·팝업·투어 기획서 |
 | [`persona-analysis`](https://github.com/qorrkdud/cardnews-bot/blob/main/skills/persona-analysis/SKILL.md) | 카드뉴스 독자(20~30대 뷰티 초보) 페르소나 정리, 후보 소식·문구가 눈높이에 맞는지 점검 |
+| [`seeding-sheet`](https://github.com/qorrkdud/cardnews-bot/blob/main/skills/seeding-sheet/SKILL.md) | 크리에이터 시딩 관리 시트(.xlsx) 생성: 크리에이터 리스트(드롭다운·상태별 색상·저장·공유율 자동 계산), 연락 문구 6단계 템플릿, 설정 탭 |
 
 </details>
 

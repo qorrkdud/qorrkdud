@@ -29,11 +29,11 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 <a href="https://qorrkdud.github.io"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 <td align="center" width="50%" valign="top">
-<a href="https://claude.ai/artifact/6rW4n8gwSWaQiteef9ZfxT"><img src="assets/portfolio-thumb-bm.svg" height="220"/></a>
+<a href="https://qorrkdud.github.io/works/claude/tense-bm/"><img src="assets/portfolio-thumb-bm.svg" height="220"/></a>
 <h3>브랜드 매니저(BM) 포트폴리오</h3><p>컨실러 리뷰 4,359개로 찾은 신제품·캡슐 리필·채널 기획, BM 에이전트 3개</p>
 <img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Product%20Planning-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20Agent-6E8466?style=flat-square"/>
 <br/><br/>
-<a href="https://claude.ai/artifact/6rW4n8gwSWaQiteef9ZfxT"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://qorrkdud.github.io/works/claude/tense-bm/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 </tr><tr>
 <td align="center" width="50%" valign="top">
@@ -99,8 +99,8 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/resume.svg" height="220"/></a>
-<h3>뷰티 콘텐츠 마케터 이력서</h3><p>센슬뷰티 지원용 · 오프뷰티 지원용 · 마케터 공통 · 자소서 없는 버전, Word 파일 4종</p>
-<img src="https://img.shields.io/badge/Resume-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Word-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/4%20Versions-6E8466?style=flat-square"/>
+<h3>뷰티 콘텐츠 마케터 · BM 이력서</h3><p>텐스 BM 지원용 · 센슬뷰티 지원용 · 오프뷰티 지원용 · 마케터 공통 · 자소서 없는 버전, Word 파일 5종</p>
+<img src="https://img.shields.io/badge/Resume-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Word-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/5%20Versions-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://raw.githubusercontent.com/qorrkdud/qorrkdud/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EB%B0%B1%EA%B0%80%EC%98%81_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EC%98%A4%ED%94%84%EB%B7%B0%ED%8B%B0.docx"><img src="https://img.shields.io/badge/%EC%98%A4%ED%94%84%EB%B7%B0%ED%8B%B0-6E8466?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>

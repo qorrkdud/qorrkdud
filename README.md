@@ -53,6 +53,21 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </td>
 </tr><tr>
 <td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/sensel/index.html"><img src="assets/sensel.svg" height="220"/></a>
+<h3>센슬 타임 블러쉬 콘텐츠</h3><p>무신사 리뷰 930개로 고객 3유형을 나누고 만든 숏폼·Meta 광고·캐러셀 시안 14개 (개인 작업)</p>
+<img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Short--form-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Meta%20Ads-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/sensel/index.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/offbeauty/portfolio.html"><img src="assets/offbeauty.svg" height="220"/></a>
+<h3>오프뷰티 매장·SNS 콘텐츠</h3><p>리뷰·SNS·가격 분석, 득템 레시피 캐러셀, 매장 숏폼 A/B, 틱톡 운영표 (개인 작업)</p>
+<img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Short--form-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/TikTok%20Planning-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://qorrkdud.github.io/works/offbeauty/portfolio.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/#cardnews"><img src="https://qorrkdud.github.io/works/cardnews/2026-12-02_01_cover.png" height="220"/></a>
 <h3>뷰티 카드뉴스 자동 생성 봇</h3><p>소재 수집 → 페르소나 주제 선정 → 문구 → 카드 렌더링 자동화, 카드 25장</p>
 <img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/PowerShell-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/HTML%20Template-6E8466?style=flat-square"/>
@@ -130,6 +145,12 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 <a href="https://raw.githubusercontent.com/qorrkdud/qorrkdud/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EB%B0%B1%EA%B0%80%EC%98%81_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EC%98%A4%ED%94%84%EB%B7%B0%ED%8B%B0.docx"><img src="https://img.shields.io/badge/%EC%98%A4%ED%94%84%EB%B7%B0%ED%8B%B0-6E8466?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
 <a href="https://raw.githubusercontent.com/qorrkdud/qorrkdud/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EB%B0%B1%EA%B0%80%EC%98%81_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EB%A7%88%EC%BC%80%ED%84%B0%EA%B3%B5%ED%86%B5.docx"><img src="https://img.shields.io/badge/%EA%B3%B5%ED%86%B5-6E8466?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
 <a href="https://raw.githubusercontent.com/qorrkdud/qorrkdud/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EB%B0%B1%EA%B0%80%EC%98%81_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EB%A7%88%EC%BC%80%ED%84%B0%EA%B3%B5%ED%86%B5_%EC%9E%90%EC%86%8C%EC%84%9C%EC%97%86%EC%9D%8C.docx"><img src="https://img.shields.io/badge/%EC%9E%90%EC%86%8C%EC%84%9C%20%EC%97%86%EC%9D%8C-6E8466?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" colspan="2" valign="top">
+<img src="assets/thesis.svg" height="220"/>
+<h3>졸업논문: 모바일 뷰티 숏폼 이용 실태</h3><p>20대 100명에게 직접 설문했습니다. 숏폼을 보고 구매한 경험 75%, 보는 이유 1위는 “제품 후기”(49%)</p>
+<img src="https://img.shields.io/badge/Survey-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Short--form-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Data%20Analysis-6E8466?style=flat-square"/>
 </td>
 </tr>
 </table>

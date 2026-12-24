@@ -44,11 +44,12 @@
 <table>
 <tr>
 <td align="center" width="50%" valign="top">
-<a href="https://github.com/qorrkdud/qorrkdud/tree/main/portfolio/blancnature"><img src="assets/blancnature.svg" height="220"/></a>
-<h3>블랑네이처 AI 콘텐츠 포트폴리오</h3><p>클렌징폼 리뷰에서 찾은 고객 3명에게 맞춘 릴스 A/B·광고·상세페이지·카드뉴스, 제품만 고르면 카드 5장이 나오는 도구 (브랜드와 관계없는 개인 작업)</p>
+<a href="https://qorrkdud.github.io/works/blancnature/"><img src="assets/blancnature.svg" height="220"/></a>
+<h3>블랑네이처 AI 콘텐츠 포트폴리오</h3><p>클렌징폼 리뷰에서 찾은 고객 3명에게 맞춘 릴스 A/B·광고·상세페이지·카드뉴스, 제품만 고르면 카드뉴스와 릴스 프롬프트가 나오는 도구 (브랜드와 관계없는 개인 작업)</p>
 <img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20Video-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/portfolio/blancnature"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://qorrkdud.github.io/works/blancnature/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 <td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/works/sensel/index.html"><img src="assets/sensel.svg" height="220"/></a>
@@ -139,6 +140,15 @@
 <img src="https://img.shields.io/badge/Claude-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Research-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Strategy-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://qorrkdud.github.io/#claude"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/blancnature/carousel-tool.html"><img src="assets/blancnature-carousel.jpg" height="220"/></a>
+<h3>블랑네이처 캐러셀 도구</h3><p>제품 8개와 고객 3명 중에서 고르면 표지 A/B·본문 카드, 인스타그램 캡션, 10초 릴스 프롬프트 3개가 바로 나오는 도구 (개인 작업)</p>
+<img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Carousel-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Reels%20Prompt-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/qorrkdud/tree/main/portfolio/blancnature"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://qorrkdud.github.io/works/blancnature/carousel-tool.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 </tr>
 </table>

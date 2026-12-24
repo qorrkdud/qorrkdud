@@ -35,8 +35,8 @@
   <text x="56" y="232" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="50" font-weight="800" fill="#F7F6F0">마케터 이력서</text>
   <text x="56" y="282" font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="21" fill="#EEF3EA">리뷰 1.4만 건 분석 · AI 숏폼 27편 · 시딩 22명</text>
   <g font-family="Pretendard, 'Noto Sans KR', 'Malgun Gothic', sans-serif" font-size="17" font-weight="700" fill="#2F3F2B">
-    <rect x="56" y="324" width="150" height="38" rx="19" fill="#F7F6F0"/><text x="131" y="349" text-anchor="middle">오프뷰티 지원용</text>
-    <rect x="218" y="324" width="120" height="38" rx="19" fill="#F7F6F0"/><text x="278" y="349" text-anchor="middle">마케터 공통</text>
-    <rect x="350" y="324" width="120" height="38" rx="19" fill="#F7F6F0"/><text x="410" y="349" text-anchor="middle">자소서 없음</text>
+    <rect x="56" y="324" width="140" height="38" rx="19" fill="#F7F6F0"/><text x="126" y="349" text-anchor="middle">콘텐츠 마케터</text>
+    <rect x="208" y="324" width="64" height="38" rx="19" fill="#F7F6F0"/><text x="240" y="349" text-anchor="middle">BM</text>
+    <rect x="284" y="324" width="120" height="38" rx="19" fill="#F7F6F0"/><text x="344" y="349" text-anchor="middle">자소서 없음</text>
   </g>
 </svg>

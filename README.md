@@ -6,10 +6,9 @@
 
 ## About Me
 
-안녕하세요, **AI로 기획부터 제작까지 뷰티 콘텐츠를 만드는 콘텐츠 마케터 백가영**입니다.<br/>
-Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도구로 촬영 없이 광고 소재를 만듭니다.<br/>
-리뷰와 경쟁 광고를 분석해 무엇을 말할지 정하고, 신제품과 판매 채널 기획까지 해 봅니다.<br/>
-관심 분야: **뷰티 브랜드 마케팅 · BM(신제품·채널 기획) · AI 콘텐츠 자동화 · 숏폼·캐러셀**
+안녕하세요, **리뷰에서 할 말을 찾아 AI로 뷰티 콘텐츠를 만드는 콘텐츠 마케터 백가영**입니다.<br/>
+카드뉴스·캐러셀 제작을 자동화하고, 신제품과 판매 채널 기획(BM)까지 해 봅니다.<br/>
+관심 분야: **뷰티 브랜드 마케팅 · BM · AI 콘텐츠 자동화 · 숏폼**
 
 <a href="https://qorrkdud.github.io"><img src="https://img.shields.io/badge/Portfolio-6E8466?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 <a href="mailto:qorrkdud1217@naver.com"><img src="https://img.shields.io/badge/Email-6E8466?style=for-the-badge"/></a>
@@ -18,7 +17,7 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 
 ## Projects
 
-### 포트폴리오
+### Portfolio
 
 <table>
 <tr>
@@ -40,7 +39,7 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </tr>
 </table>
 
-### 콘텐츠 작업
+### Content Projects
 
 <table>
 <tr>
@@ -106,7 +105,7 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </tr>
 </table>
 
-### AI 자동화 · 리포트
+### AI Automation & Reports
 
 <table>
 <tr>
@@ -144,7 +143,7 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </tr>
 </table>
 
-### 팀 프로젝트 · 학교 작업
+### Team & School Projects
 
 <table>
 <tr>
@@ -175,7 +174,7 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </tr>
 </table>
 
-### 이력서
+### Resume
 
 <table>
 <tr>

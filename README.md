@@ -8,8 +8,8 @@
 
 안녕하세요, **AI로 기획부터 제작까지 뷰티 콘텐츠를 만드는 콘텐츠 마케터 백가영**입니다.<br/>
 Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도구로 촬영 없이 광고 소재를 만듭니다.<br/>
-리뷰·경쟁 광고·상세페이지를 분석해 "무엇을 말할지"부터 정하는 걸 좋아합니다.<br/>
-관심 분야: **뷰티 브랜드 마케팅 · AI 콘텐츠 자동화 · 숏폼·캐러셀 · 고객 페르소나 분석**
+리뷰와 경쟁 광고를 분석해 무엇을 말할지 정하고, 신제품과 판매 채널 기획까지 해 봅니다.<br/>
+관심 분야: **뷰티 브랜드 마케팅 · BM(신제품·채널 기획) · AI 콘텐츠 자동화 · 숏폼·캐러셀**
 
 <a href="https://qorrkdud.github.io"><img src="https://img.shields.io/badge/Portfolio-6E8466?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 <a href="mailto:qorrkdud1217@naver.com"><img src="https://img.shields.io/badge/Email-6E8466?style=for-the-badge"/></a>

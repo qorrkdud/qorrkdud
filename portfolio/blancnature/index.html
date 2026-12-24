@@ -540,6 +540,14 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
 .tbox{display:block;width:100%;height:1010px;margin-top:24px;border:1px solid #d8e4d3;border-radius:20px;background:#f3f8f0}
 .tmore{display:flex;align-items:center;gap:14px 22px;margin-top:20px}.tmore .cta{flex:none;margin:0}.tmore p{color:var(--sub);font-size:16px}
 @media(max-width:760px){.tbox{height:1010px}.tmore{flex-direction:column;align-items:flex-start}}
+/* 맨 아래 연락처: 밑줄 없이 이름표와 얇은 선으로 */
+footer .c{align-self:end}
+footer .c a{display:grid;grid-template-columns:6.5em minmax(0,1fr) auto;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid #ffffff2e;text-decoration:none;font-size:18px;font-weight:600;color:#fff;overflow-wrap:anywhere}
+footer .c a:first-child{border-top:1px solid #ffffff2e}
+footer .c a::after{content:"↗";color:#cfe2d5;font-weight:400;transition:transform .2s}
+footer .c a:hover::after{transform:translate(2px,-2px)}
+footer .c a i{font-style:normal;font-size:14px;font-weight:500;color:#cfe2d5}
+@media(max-width:520px){footer .c a{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-size:17px}footer .c a i{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -849,8 +857,8 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
 
 <footer><div class="w">
   <h2>끝까지 봐 주셔서<br><b>감사합니다</b></h2>
-  <div class="c"><a href="mailto:qorrkdud1217@naver.com">qorrkdud1217@naver.com</a><a href="https://www.instagram.com/weekly.beauty.recipe/" target="_blank" rel="noopener">@weekly.beauty.recipe</a><a href="https://github.com/qorrkdud" target="_blank" rel="noopener">github.com/qorrkdud<span>깃허브에서 학교·팀 프로젝트까지 모든 작업 보기</span></a></div>
-  <p class="f">지원용 포트폴리오이며 언급된 브랜드의 공식 자료가 아닙니다. AI로 만든 영상과 이미지는 모두 시안입니다. 리뷰와 광고 분석은 2026년 11~12월에 진행했으며, 수집과 집계에 AI 도구를 썼습니다.</p>
+  <div class="c"><a href="mailto:qorrkdud1217@naver.com"><i>메일</i>qorrkdud1217@naver.com</a><a href="https://www.instagram.com/weekly.beauty.recipe/" target="_blank" rel="noopener"><i>인스타그램</i>@weekly.beauty.recipe</a><a href="https://github.com/qorrkdud" target="_blank" rel="noopener"><i>깃허브</i>github.com/qorrkdud</a></div>
+  <p class="f">지원용 포트폴리오이며 언급된 브랜드의 공식 자료가 아닙니다. AI로 만든 영상과 이미지는 모두 시안입니다.</p>
 </div></footer>
 
 <script>

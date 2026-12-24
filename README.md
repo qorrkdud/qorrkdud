@@ -44,21 +44,12 @@
 <table>
 <tr>
 <td align="center" width="50%" valign="top">
-<a href="https://qorrkdud.github.io/works/blancnature/"><img src="assets/blancnature.svg" height="220"/></a>
-<h3>블랑네이처 AI 콘텐츠 포트폴리오</h3><p>클렌징폼 리뷰에서 찾은 고객 3명에게 맞춘 릴스 A/B·광고·상세페이지·카드뉴스, 제품만 고르면 카드뉴스와 릴스 프롬프트가 나오는 도구 (브랜드와 관계없는 개인 작업)</p>
-<img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20Video-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/>
-<br/><br/>
-<a href="https://github.com/qorrkdud/qorrkdud/tree/main/portfolio/blancnature"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://qorrkdud.github.io/works/blancnature/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-</td>
-<td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/works/sensel/index.html"><img src="assets/sensel.svg" height="220"/></a>
 <h3>센슬 타임 블러쉬 콘텐츠</h3><p>무신사 리뷰 930개로 고객 3유형을 나누고 만든 숏폼·Meta 광고·캐러셀 시안 14개 (개인 작업)</p>
 <img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Short--form-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Meta%20Ads-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/sensel/index.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/works/offbeauty/portfolio.html"><img src="assets/offbeauty.svg" height="220"/></a>
 <h3>오프뷰티 매장·SNS 콘텐츠</h3><p>리뷰·SNS·가격 분석, 득템 레시피 캐러셀, 매장 숏폼 A/B, 틱톡 운영표 (개인 작업)</p>
@@ -66,6 +57,7 @@
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/offbeauty/portfolio.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/#hersteller"><img src="https://qorrkdud.github.io/works/hersteller/carousel/01_cover_A.png" height="220"/></a>
 <h3>허스텔러 마케팅 콘텐츠</h3><p>리뷰 753건 분석으로 찾은 "속건조" 메시지, 시딩 패키지, 훅 A/B 영상</p>
@@ -73,7 +65,6 @@
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/hersteller/site/index.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/#whipped"><img src="https://qorrkdud.github.io/works/hersteller/site/assets/whip_a_poster.jpg" height="220"/></a>
 <h3>휩드 분석·릴스 기획</h3><p>페르소나·CJM, 광고 10편 비교, 상세페이지 분석 → 숏폼 A/B 기획</p>
@@ -81,6 +72,7 @@
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/whipped/portfolio.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/#numbuzin"><img src="https://qorrkdud.github.io/works/hersteller/site/assets/nz_a_poster.jpg" height="220"/></a>
 <h3>넘버즈인 AI 광고 영상</h3><p>촬영 없이 AI로 만든 세럼 제형 클로즈업 A/B</p>
@@ -88,7 +80,6 @@
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/numbuzin/portfolio.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/#menokin"><img src="assets/menokin.svg" height="220"/></a>
 <h3>메노킨 페르소나 영상</h3><p>타깃 고객의 하루를 AI 영상으로, 버블팩 경쟁 광고 브리핑</p>
@@ -96,6 +87,7 @@
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/claude/menokin-portfolio/index.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+</tr><tr>
 <td align="center" width="50%" valign="top">
 <a href="https://github.com/qorrkdud/alternativestereo-sponsored-content"><img src="assets/alternativestereo.svg" height="220"/></a>
 <h3>얼터너티브스테레오 협찬 콘텐츠</h3><p>레퍼런스 13건 분석, 협찬 리뷰 가이드, 블로그 원고·디자인 페이지</p>

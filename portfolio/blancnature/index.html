@@ -249,8 +249,8 @@ footer .f{grid-column:1/-1;border-top:1px solid #5c5c5c;padding-top:22px;color:#
 .paper{margin-top:56px;background:#eef6ea;padding:clamp(24px,3.4vw,40px)}
 .paper h3{font-family:var(--ti);font-size:clamp(21px,2.3vw,28px);line-height:1.4}.paper h3 em{display:block;width:fit-content;font-style:normal;font-size:.8em;line-height:1.3;background:var(--deep);color:#fff;padding:7px 14px 5px;margin-bottom:14px}
 .paper .ttl{margin-top:6px;color:var(--sub);font-size:16px}.paper .two{margin-top:26px}
-#make .st{font-family:var(--ti);font-size:clamp(21px,2.3vw,28px);line-height:1.4;margin-top:44px}#make .st.line{margin-top:64px;padding-top:44px;border-top:1px solid var(--line)}
-#make .try{margin-top:18px}#make .qc{margin-top:24px}.qc ul li:first-child{padding-top:0}.qc figcaption span{display:block;font-weight:400;font-size:14px;color:var(--sub);margin-top:2px}
+#fix{margin-top:56px}#fix .st{font-family:var(--ti);font-size:clamp(21px,2.3vw,28px);line-height:1.4}
+#fix .try{margin-top:18px}.qc ul li:first-child{padding-top:0}.qc figcaption span{display:block;font-weight:400;font-size:14px;color:var(--sub);margin-top:2px}
 .whyab{margin-top:36px;max-width:800px}.whyab h4{font-size:20px;line-height:1.4;margin:0}.whyab p{margin-top:6px;line-height:1.6;word-break:keep-all}.whyab .m{color:var(--sub);font-size:15px}
 .who .big small{display:inline;margin:0;font-size:16px;font-weight:500;color:var(--sub);letter-spacing:-.02em}
 .read{display:none;position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--green);transform-origin:left}
@@ -278,7 +278,7 @@ footer .f{grid-column:1/-1;border-top:1px solid #5c5c5c;padding-top:22px;color:#
  .hint{text-align:left;font-size:14px;margin-bottom:6px}.jump button{grid-template-columns:minmax(0,1fr);gap:0;padding:7px 0 8px 12px}.jump b{font-size:16px}.jump span{font-size:14px;line-height:1.4}
 }
 @media(max-width:479px){
- .fit{--w:clamp(110px,calc((100svh - 540px)*.5625),200px);grid-template-columns:repeat(2,minmax(0,1fr))}.fit .v{margin-inline:auto}.fit .cap{text-align:center}.fit .same{grid-column:1/-1}
+ .fit{--w:clamp(110px,calc((100svh - 540px)*.5625),200px);grid-template-columns:repeat(2,minmax(0,1fr))}.fit .v{margin-inline:auto;max-width:100%}.fit .cap{text-align:center}.fit .same{grid-column:1/-1}
  .fit .shots li{padding:5px 0}
  .flip{--c:min(100%,max(240px,calc((100svh - 330px)*.8)));grid-template-columns:minmax(0,1fr);gap:12px}.view{width:var(--c);margin-inline:auto}.ctl{justify-content:center;margin:0}.ths{display:none}
 }
@@ -351,8 +351,8 @@ h1,h2,h3.pt,h3.vt,.so h3,.me h2,footer h2,.nums b{font-family:var(--ti);font-wei
 /* ===== 2안 디자인: 흰 바탕, 진한 초록, 둥근 모서리, 만든 작업을 크게 ===== */
 :root{--green:#1c6b3c;--deep:#004d33;--ink:#10201a;--sub:#40504a;--mint:#dbecc9;--mint2:#bfe3b5;--line:#e2e8df;--tile:#eef3ec;--ti:"Wanted Sans Variable","Wanted Sans",Pretendard,"Malgun Gothic",sans-serif}
 body{font-family:var(--ti)}
-h1,h2,h3.pt,h3.vt,.so h3,.me h2,footer h2,.nums b,#make .st,.paper h3,.same h3,.whyab h4,.ag h4,.row h3{font-family:var(--ti);font-weight:800;letter-spacing:-.045em}
-h2,h3.pt,h3.vt,#make .st{color:var(--deep)}
+h1,h2,h3.pt,h3.vt,.so h3,.me h2,footer h2,.nums b,#fix .st,.paper h3,.same h3,.whyab h4,.ag h4,.row h3{font-family:var(--ti);font-weight:800;letter-spacing:-.045em}
+h2,h3.pt,h3.vt,#fix .st{color:var(--deep)}
 .logo{font:800 21px/1 var(--ti);letter-spacing:-.03em;color:var(--deep)}
 .prop{background:#fff}
 .v,.three .v,.feat .v,.mom .v{border-radius:20px;overflow:hidden}
@@ -534,6 +534,70 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
 .made a{min-width:0;flex-shrink:1}.adc{scroll-margin-top:100px}
 @media(min-width:761px) and (max-width:1080px){.row .made a{width:122px}.made span{font-size:15px}}
 @media(max-width:760px){.made{gap:8px}.made a{width:33.3%}.made span{font-size:14px}.made img{border-radius:14px}}
+/* 워크플로우, 트렌드 리서치, 4주 계획 */
+.lead{margin-top:16px;color:var(--sub);max-width:44em;text-wrap:pretty}
+/* 워크플로우 */
+.wf{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 18px;margin-top:52px}
+.wf li{position:relative;padding-top:34px}
+.wf li::before{content:"";position:absolute;top:7px;left:0;right:-18px;height:2px;background:#bfdcc0}
+.wf li:last-child::before{right:0}
+.wf li::after{content:"";position:absolute;top:0;left:0;width:16px;height:16px;border-radius:50%;background:var(--deep)}
+.wf h3{font-weight:800;color:var(--deep);font-size:20px}
+.wf .bx{height:188px;margin-top:14px;border-radius:18px;background:#eef6e9;padding:18px 16px;display:flex;flex-direction:column;justify-content:center;gap:4px;overflow:hidden}
+.wf .bx q{quotes:none;font-size:19px;font-weight:700;line-height:1.4;text-wrap:balance}
+.wf .bx b{font-size:38px;line-height:1.1;font-weight:800;letter-spacing:-.05em;color:var(--deep)}
+.wf .bx span{font-size:15px;line-height:1.4;color:var(--sub)}
+.wf .ph{padding:0}.wf .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.wf p{margin-top:14px;font-size:16px;line-height:1.5;text-wrap:pretty}
+.wf .tl{margin-top:8px;font-size:15px;color:#3a6e4c;font-weight:600}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin-top:44px;border-top:1px solid var(--line)}
+.duo div{padding-top:18px}.duo dt{font-weight:700;color:var(--deep)}.duo dd{margin-top:4px;color:var(--sub);font-size:16px}
+/* 트렌드 */
+.tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(28px,5vw,72px);align-items:center;margin-top:44px}
+.fn{display:grid;gap:18px}
+.fn li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:baseline}
+.fn b{font-size:34px;line-height:1.1;font-weight:800;letter-spacing:-.05em;color:var(--deep)}
+.fn span{font-size:17px;line-height:1.45}
+.fn i{grid-column:1/-1;height:14px;border-radius:4px;background:var(--green);width:max(4px,var(--w))}
+.sc{margin-top:36px;padding-top:22px;border-top:1px solid var(--line)}
+.sc h3 small{display:block;font-size:16px;font-weight:500;color:var(--sub);letter-spacing:0}
+.sc ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:18px}
+.sc li{font-size:15px;line-height:1.35}.sc li b{display:block;font-size:26px;font-weight:800;color:var(--deep);line-height:1.2}
+.sc li i{display:block;height:8px;border-radius:8px;margin:6px 0 8px;background:linear-gradient(var(--green),var(--green)) 0 0/calc(var(--n)*20%) 100% no-repeat,#e3ebe0}
+.sc p{margin-top:20px;font-size:16px;color:var(--sub);max-width:42em;text-wrap:pretty}
+.tr figure img{border-radius:18px;width:100%}.tr figcaption{margin-top:10px;font-size:15px;color:var(--sub);line-height:1.45}
+/* 4주 계획 */
+.wk{display:grid;gap:12px;margin-top:40px}
+.wk>li{display:grid;grid-template-columns:200px minmax(0,1fr) 210px;gap:clamp(18px,2.6vw,40px);align-items:center;background:var(--bg);border-radius:24px;padding:22px 28px}
+.wk h3{font-size:24px;font-weight:800;color:var(--c)}.wk h3 small{display:block;font-size:16px;font-weight:600;color:var(--ink);letter-spacing:0}
+.wk ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.wk ol li{background:#ffffffc7;border-radius:14px;padding:13px 15px 14px;font-size:16px;line-height:1.42;text-wrap:pretty}
+.wk ol b{display:block;font-size:15px;color:var(--c);margin-bottom:3px}
+.wk ol .new{background:none;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 45%,transparent)}
+.wk .see{font-size:16px;line-height:1.45}.wk .see span{display:block;font-size:15px;color:var(--sub)}.wk .see b{font-size:19px}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-size:15px;color:var(--sub)}
+.key span::before{content:"";display:inline-block;width:16px;height:12px;border-radius:4px;margin-right:7px;vertical-align:-1px;background:#dbecc9}.key span+span::before{background:none;box-shadow:inset 0 0 0 1.5px #7fa58b}
+@media(max-width:1080px){.wf{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 18px}.wf li:nth-child(3)::before{right:0}
+ .wk>li{grid-template-columns:minmax(0,1fr) auto;gap:16px}.wk ol{grid-column:1/-1;grid-row:2}}
+@media(max-width:760px){
+ .wf{grid-template-columns:minmax(0,1fr);gap:0;margin-top:32px}
+ .wf li{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:0 14px;padding:0 0 30px 30px;align-items:start;grid-template-rows:auto auto 1fr}
+ .wf li::before,.wf li:nth-child(3)::before{top:8px;bottom:-8px;left:7px;right:auto;width:2px;height:auto}.wf li:last-child::before{display:none}.wf li::after{top:6px}
+ .wf .bx{grid-column:2;grid-row:1/4;height:116px;margin:4px 0 0;padding:10px 12px;border-radius:14px}
+ .wf .bx.ph{padding:0}.wf .bx br{display:none}.wf .bx span{text-wrap:balance}
+ .wf .bx q{font-size:15px;line-height:1.38}.wf .bx b{font-size:28px}.wf .bx span{font-size:14px;line-height:1.3}
+ .wf h3,.wf p{grid-column:1}.wf p{margin-top:4px}.wf .tl{margin-top:4px}
+ .duo{grid-template-columns:1fr;margin-top:8px}
+ .tr{grid-template-columns:minmax(0,1fr);margin-top:30px}.tr figure{max-width:250px}
+ .fn b{font-size:28px}.fn span{font-size:16px}
+ .sc ul{grid-template-columns:minmax(0,1fr);gap:10px}.sc li{display:grid;grid-template-columns:7.6em 1fr 1.4em;gap:12px;align-items:center;font-size:16px}.sc li i{order:2;margin:0}.sc li b{order:3;font-size:18px}
+ .wk>li{grid-template-columns:minmax(0,1fr);padding:20px 18px;gap:14px}.wk ol{grid-template-columns:minmax(0,1fr);grid-row:auto;gap:8px}
+ .wk ol li{display:grid;grid-template-columns:1.6em 1fr;gap:8px}.wk ol b{margin:0;font-size:16px}
+}
+.tlead{margin:6px 0 0;color:var(--sub);max-width:44em}
+.tbox{display:block;width:100%;height:1010px;margin-top:24px;border:1px solid #d8e4d3;border-radius:20px;background:#f3f8f0}
+.tmore{display:flex;align-items:center;gap:14px 22px;margin-top:20px}.tmore .cta{flex:none;margin:0}.tmore p{color:var(--sub);font-size:16px}
+@media(max-width:760px){.tbox{height:1010px}.tmore{flex-direction:column;align-items:flex-start}}
 </style>
 </head>
 <body>
@@ -541,7 +605,7 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
 <nav aria-label="주요 메뉴"><div class="w">
   <a class="logo" href="#home">백가영</a>
   <div class="links">
-    <a href="#blanc">블랑네이처 작업</a><a href="#blanc-agent">에이전트</a><a href="#best">아비브 작업</a><a href="#research">리서치</a><a href="#short">숏폼</a><a href="#make">제작 과정</a><a href="#sns">채널 운영</a>
+    <a href="#blanc">블랑네이처 작업</a><a href="#blanc-agent">에이전트</a><a href="#best">아비브 작업</a><a href="#research">리서치</a><a href="#short">숏폼</a><a href="#trend">트렌드</a><a href="#sns">채널 운영</a>
   </div>
 </div><i class="read" aria-hidden="true"></i></nav>
 
@@ -553,7 +617,7 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
     <ul class="nums kpi">
       <li><b>약 7.3만 건</b><span>분석한 화장품 리뷰</span></li>
       <li><b>27편</b><span>AI로 만든 숏폼</span></li>
-      <li><b>26개</b><span>내 계정 게시물 (2026.12.21)</span></li>
+      <li><b>26개</b><span>제 계정 게시물 (2026.12.21)</span></li>
     </ul>
     <a class="cta" href="#blanc">블랑네이처 작업 보기</a>
   </div>
@@ -571,9 +635,9 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
 </div></div>
 
 <section class="s prop" id="blanc"><div class="w">
-  <h2>블랑네이처, 고객 3명에 맞춰 만들었습니다</h2>
+  <h2>블랑네이처, 고객 3명에게 맞춰 만들었습니다</h2>
   <p style="margin:14px 0 30px;color:var(--sub);max-width:46em">아크네 클렌징폼 리뷰 약 5.9만 건을 먼저 AI로 분석하고, 고객을 3명으로 나눴습니다.</p>
-  <div class="so lead1"><p>"한 통 다 썼는데 그대로"</p><h3>별점 1~3점 리뷰에서 가장 많은 불만은 써 본 뒤 효과를 못 느꼈다는 말(15.7%)이었습니다. 그래서 효과를 약속하지 않고, 일반 폼과 다른 점을 질감과 쓰는 장면으로 보여 줍니다.</h3></div>
+  <div class="so lead1"><p>“한 통 다 썼는데 그대로”</p><h3>별점 1~3점 리뷰에서 가장 많은 불만은 써 본 뒤 효과를 못 느꼈다는 말(15.7%)이었습니다. 그래서 효과를 약속하지 않고, 일반 폼과 다른 점을 질감과 쓰는 장면으로 보여 줍니다.</h3></div>
   <h3 class="pt" style="margin-top:44px">고객 페르소나 3명</h3>
   <div class="rows">
     <article class="row" style="--bg:#dbecc9;--c:#1c6b3c"><div><p class="pc">43.8%</p><h3>김하늘<small>피지·트러블을 관리하는 지성·복합성</small></h3><p class="say"><span>리뷰에 나온 말</span>“일반 폼이랑 차이 모르겠다”</p><p class="show"><span>보여 줄 것</span>일반 폼과 무엇이 다른지</p></div>
@@ -590,9 +654,9 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
   <p class="one">리뷰를 읽은 바로 그 클렌징폼으로, 첫 3초가 다른 릴스 2편을 만들었습니다.</p>
   <div class="feat fit">
     <div><div class="v"><video src="assets/blanc_foam_a_cc.mp4" poster="assets/blanc_foam_a.jpg" controls playsinline preload="none" aria-label="블랑네이처 클렌징폼 릴스 A안"></video></div>
-      <div class="cap"><p class="t"><em>[A안 질감형]</em> "오늘은 거품부터 볼까요?"</p><p class="m">15초 · 두 손 거품으로 시작</p></div></div>
+      <div class="cap"><p class="t"><em>[A안 질감형]</em> “오늘은 거품부터 볼까요?”</p><p class="m">15초 · 두 손 거품으로 시작</p></div></div>
     <div><div class="v"><video src="assets/blanc_foam_b_cc.mp4" poster="assets/blanc_foam_b.jpg" controls playsinline preload="none" aria-label="블랑네이처 클렌징폼 릴스 B안"></video></div>
-      <div class="cap"><p class="t"><em>[B안 고민 공감형]</em> "번들거리는 날, 뭘로 씻을까?"</p><p class="m">15초 · 피지 고민으로 시작</p></div></div>
+      <div class="cap"><p class="t"><em>[B안 고민 공감형]</em> “번들거리는 날, 뭘로 씻을까?”</p><p class="m">15초 · 피지 고민으로 시작</p></div></div>
     <div class="same"><h3>첫 3초만 다르고, 뒤는 똑같습니다</h3>
       <ol class="shots">
         <li><img src="assets/blanc_foam_s2.jpg" alt="" loading="lazy"><div><span class="sec">3–7초</span><h4>손끝으로 가볍게</h4><p>힘주지 않고 거품을 펴는 모습</p></div></li>
@@ -619,7 +683,7 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
   <h3 class="vt" id="blanc-mom">엄마를 위한 영상</h3>
   <p class="one">상세페이지를 15초로 줄여, 엄마가 톡으로 보내는 영상으로 만들었습니다.</p>
   <div class="mom"><div class="v"><video src="assets/blanc_mom.mp4?v=3" poster="assets/blanc_mom.jpg?v=2" controls playsinline preload="none" aria-label="엄마가 아들에게 보내는 클렌징폼 세안법 영상"></video></div>
-    <div class="same"><h3>"말로 설명하지 말고 이 영상을 보내 주세요"</h3>
+    <div class="same"><h3>“말로 설명하지 말고 이 영상을 보내 주세요”</h3>
       <ol class="shots">
         <li><img src="assets/blanc_mom1.jpg?v=2" alt="" loading="lazy"><div><span class="sec">0–3초</span><h4>톡으로 보내기</h4><p>아들에게 설명하기 어려운 엄마 마음으로 시작</p></div></li>
         <li><img src="assets/blanc_mom2.jpg" alt="" loading="lazy"><div><span class="sec">3–10초</span><h4>세안 3단계</h4><p>20~30초는 숫자를 세면서 보여 주기</p></div></li>
@@ -641,7 +705,7 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
   <h3 class="vt" id="blanc-guide-video">건성·민감 고객을 위한 영상</h3>
   <p class="one">카드뉴스에서 꼭 필요한 순서만 골라 15초로 줄였습니다.</p>
   <div class="mom"><div class="v"><video src="assets/blanc_seoyeon.mp4" poster="assets/blanc_seoyeon.jpg" controls playsinline preload="none" aria-label="건성·민감 고객에게 힘주지 않는 클렌징폼 세안 순서를 알려 주는 영상"></video></div>
-    <div class="same"><h3>"손에 힘부터 빼 보세요"</h3>
+    <div class="same"><h3>“손에 힘부터 빼 보세요”</h3>
       <ol class="shots">
         <li><img src="assets/blanc_seoyeon1.jpg" alt="" loading="lazy"><div><span class="sec">0–3초</span><h4>세안 후 자꾸 당긴다면</h4><p>건성·민감 고객의 불만 2위로 시작</p></div></li>
         <li><img src="assets/blanc_seoyeon2.jpg" alt="" loading="lazy"><div><span class="sec">3–7초</span><h4>손에 힘 빼기</h4><p>거품을 올려 손끝으로 20~30초</p></div></li>
@@ -670,6 +734,25 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
       <figure><img src="assets/blanc_model3.jpg" alt="세안 후 흰 수건으로 얼굴을 누르는 모델과 블랑네이처 클렌징폼" loading="lazy"><figcaption>세안 후<span>수건으로 눌러 닦기</span></figcaption></figure>
     </div>
   <p class="adnote">모델과 욕실은 ChatGPT로 만든 AI 이미지이고, 인물은 실제 사람이 아닙니다. 제품은 AI로 그리지 않았습니다.</p>
+  <h3 class="vt" id="blanc-flow">리뷰 한 줄이 릴스가 되기까지</h3>
+  <p class="lead">주 고객 김하늘의 리뷰 한 줄로 시작한 릴스 A안이 어떤 순서로 만들어졌는지 정리했습니다.</p>
+  <ol class="wf">
+    <li><h3>리뷰 읽기</h3><div class="bx"><q>“일반 폼이랑 차이 모르겠다”</q></div><p>주 고객의 불만 1위인 ‘효과를 못 느낌’에서 고른 말입니다.</p><p class="tl">Claude Code</p></li>
+    <li><h3>광고 비교</h3><div class="bx"><b>0개</b><span>35개 중 쓰는 방법을 <br>말한 광고</span></div><p>클렌징폼 광고의 큰 문구에 없던 이야기를 찾았습니다.</p><p class="tl">Claude Code, 구글 광고 투명성 센터</p></li>
+    <li><h3>첫 3초 쓰기</h3><div class="bx"><q>“오늘은 거품부터 볼까요?”</q></div><p>효과를 약속하지 않고 질감을 먼저 보여 줍니다.</p><p class="tl">Claude Code</p></li>
+    <li><h3>만들기</h3><div class="bx ph"><img src="assets/blanc_foam_a.jpg" alt="릴스 A안 첫 장면" loading="lazy"></div><p>손과 거품 장면은 AI로, 제품은 공식 사진으로 넣었습니다.</p><p class="tl">Google Flow, CapCut</p></li>
+    <li><h3>검수</h3><div class="bx"><b>5건</b><span>시안 전체에서 <br>올리기 전에 고친 곳</span></div><p>빠진 AI 생성 표시와 자막에 가린 제품 글자를 고쳤습니다.</p><p class="tl">Claude Code</p></li>
+    <li><h3>게시</h3><div class="bx"><b>12.22</b><span>인스타그램에 릴스 A안 게시</span></div><p>첫 3초만 다른 B안도 올려 3초 재생률과 저장 수를 비교할 예정입니다.</p><p class="tl">@weekly.beauty.<wbr>recipe</p></li>
+  </ol>
+  <dl class="duo">
+    <div><dt>AI에게 맡긴 일</dt><dd>리뷰와 광고 세기, 문구 초안, 장면 만들기, 컷 편집, 검수 목록</dd></div>
+    <div><dt>제가 한 일</dt><dd>만들 방향 정하기, 시안 고르기, 고칠 곳 짚기, 올릴 날과 순서 정하기</dd></div>
+  </dl>
+  <h3 class="vt" id="blanc-tool">제품만 고르면 카드 5장이 나오는 도구</h3>
+  <p class="tlead">제품과 고객을 고르면 카드가 바로 바뀝니다. 제품 8개의 공식 사진과 제품 정보를 넣어 Claude Code로 만들었습니다.</p>
+  <iframe class="tbox" id="tool" src="carousel-tool.html?mini" title="블랑네이처 캐러셀 도구. 제품과 고객을 골라 카드 5장 만들기" loading="lazy"></iframe>
+  <div class="tmore"><a class="cta" id="toolAll" href="carousel-tool.html" target="_blank" rel="noopener">모든 기능 열기</a><p>새 창에서 문구를 직접 고치고, 내 사진을 넣고, 인스타그램 캡션과 영상 프롬프트까지 만들 수 있습니다.</p></div>
+  <p class="note">포트폴리오용으로 혼자 만든 도구이며, 블랑네이처의 공식 도구가 아닙니다. 제품 사진과 정보는 공식 홈페이지에서 가져왔습니다. 클렌징폼의 고객은 리뷰에서, 다른 제품은 제품 특징에서 정했습니다.</p>
   <div id="blanc-agent">
   <h3 class="vt">블랑네이처용으로 만든 에이전트 4개</h3>
   <p style="margin:6px 0 14px;color:var(--sub)">Claude Code에 말로 시키면 리뷰부터 검수까지 맡습니다. 마지막 선택은 제가 합니다.</p>
@@ -684,10 +767,10 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
       <small style="margin-top:8px">지그재그를 뺀 58,804건 기준. 다시 나눈 결과라 위의 고객 칸(이수정 16.1%, 박서연 12.4%)과 조금 다릅니다.</small>
       <p class="oy"><b>불만마다 10개씩 뽑아 AI로 다시 확인했습니다.</b> 60개 중 50개가 맞았습니다.</p></div>
     <div class="why"><div><span class="k">입력한 말</span><p class="say">블랑네이처 클렌징폼 리뷰로 고객 유형을 나누고, 유형별로 망설이는 이유를 찾아 줘</p></div>
-      <div><span class="k">확인하고 고친 것</span><p>"당김 없이 좋아요" 같은 칭찬까지 세어 박서연이 23.0%로 나와서, 뒤에 "없다, 안"이 오면 빼도록 고쳤습니다. 이 확인은 에이전트 규칙에 넣었습니다.</p></div></div>
+      <div><span class="k">확인하고 고친 것</span><p>“당김 없이 좋아요” 같은 칭찬까지 세어 박서연이 23.0%로 나와서, 뒤에 “없다, 안”이 오면 빼도록 고쳤습니다. 이 확인은 에이전트 규칙에 넣었습니다.</p></div></div>
   </div>
   <div class="ag" role="tabpanel" id="ap1" aria-labelledby="at1" hidden>
-    <div><h4>건조·당김을 말한 클렌징폼 광고는 <b style="white-space:nowrap">35개 중 0개</b></h4>
+    <div><h4>큰 문구에 건조·당김을 쓴 클렌징폼 광고는 <b style="white-space:nowrap">35개 중 0개</b></h4>
       <ul class="bars">
         <li><span>여드름·트러블</span><i style="width:100.0%"></i><span>35개</span></li>
         <li><span>할인·특가</span><i style="width:88.6%"></i><span>31개</span></li>
@@ -731,14 +814,14 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
   <div>
     <div class="feat">
       <div><div class="v"><video src="assets/abib_a.mp4" poster="assets/abib_a.jpg" controls playsinline preload="none"></video></div>
-        <div class="cap"><p class="t"><em>[A안 사용법형]</em> "순한 폼, 이걸로 다 지워질까?"</p><p class="m">12초 · 오일로 녹이고 폼으로 마무리</p><a href="https://www.instagram.com/weekly.beauty.recipe/reel/DfynetPzdXV/" target="_blank" rel="noopener">게시한 릴스 보기</a></div></div>
+        <div class="cap"><p class="t"><em>[A안 사용법형]</em> “순한 폼, 이걸로 다 지워질까?”</p><p class="m">12초 · 오일로 녹이고 폼으로 마무리</p><a href="https://www.instagram.com/weekly.beauty.recipe/reel/DfynetPzdXV/" target="_blank" rel="noopener">게시한 릴스 보기</a></div></div>
       <div><div class="v"><video src="assets/abib_b.mp4" poster="assets/abib_b.jpg" controls playsinline preload="none"></video></div>
-        <div class="cap"><p class="t"><em>[B안 고르는 법형]</em> "다 순하다는데, 나한텐 뭐가 맞을까?"</p><p class="m">13초 · 피부 고민별 클렌저</p><a href="https://www.instagram.com/weekly.beauty.recipe/reel/Dfynu8VzaOp/" target="_blank" rel="noopener">게시한 릴스 보기</a></div></div>
+        <div class="cap"><p class="t"><em>[B안 고르는 법형]</em> “다 순하다는데, 나한텐 뭐가 맞을까?”</p><p class="m">13초 · 피부 고민별 클렌저</p><a href="https://www.instagram.com/weekly.beauty.recipe/reel/Dfynu8VzaOp/" target="_blank" rel="noopener">게시한 릴스 보기</a></div></div>
       <ol class="steps">
         <li><b>리뷰에서 찾은 것</b><strong>22%</strong><p>올리브영 리뷰 803건을 분류했더니 불만 1위가 세정력과 미끌거림이었습니다.</p></li>
         <li><b>광고와 비교한 것</b><p>아비브 클렌저 광고 16개는 이 걱정을 다루지 않았습니다.</p></li>
         <li><b>영상으로 옮긴 것</b><p>고객의 걱정을 그대로 첫 자막에 쓰고, 오일과 폼을 쓰는 순서로 답했습니다.</p></li>
-        <li><b>내가 한 일</b><p>리뷰 분류, 첫 문구와 자막, 장면 순서, AI 결과 검수. 장면 생성은 Google Flow로 했습니다.</p></li>
+        <li><b>제가 한 일</b><p>리뷰 분류, 첫 문구와 자막, 장면 순서, AI 결과 검수. 장면 생성은 Google Flow로 했습니다.</p></li>
       </ol>
     </div>
     <p class="note">AI로 만든 지원용 시안이며 실제 아비브 광고가 아닙니다. 영상 속 인물과 제품 외형은 실제와 다를 수 있습니다.</p>
@@ -758,7 +841,7 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
     <p class="ttl">「2025 모바일 뷰티 숏폼 콘텐츠 이용 실태 연구」<br>배재대 뷰티케어학과, 2025.05</p>
     <div class="two">
       <div><p class="big">75%</p><p>뷰티 숏폼을 본 뒤 제품을 산 적이 있다고 답했습니다.</p></div>
-      <div><p class="big">49%</p><p>숏폼을 보는 이유 1위는 '제품 후기'였습니다. 그래서 첫 자막을 고객 리뷰에서 찾습니다.</p></div>
+      <div><p class="big">49%</p><p>숏폼을 보는 이유 1위는 ‘제품 후기’였습니다. 그래서 첫 자막을 고객 리뷰에서 찾습니다.</p></div>
     </div>
   </div>
 </div></section>
@@ -766,48 +849,47 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
 <section class="s" id="short" style="padding-top:0"><div class="w split">
   <header><h2>AI 숏폼</h2><p>첫 자막은 세 가지 방식으로 씁니다. 쓰는 법을 보여 주거나, 고민을 말하거나, 질감을 궁금하게 만듭니다.</p></header>
   <div><ul class="three" id="r1" aria-label="AI 숏폼 3편"></ul></div>
-</div></section>
-
-<section class="s" id="make" style="padding-top:0"><div class="w">
-  <h2>장면 4개가 릴스 1편이 되기까지</h2>
-  <p style="margin:14px 0 34px;color:var(--sub);max-width:44em">AI로 장면을 하나씩 만든 뒤 이어 붙이고 자막을 넣은 13.5초 헤어팩 릴스입니다.</p>
-  <div class="flow">
-    <figure><img src="assets/src1.jpg" alt="헤어 마스크 통 장면" loading="lazy"><figcaption>제품 등장</figcaption></figure>
-    <figure><img src="assets/src2.jpg" alt="젤리 같은 헤어팩을 뜨는 장면" loading="lazy"><figcaption>질감</figcaption></figure>
-    <figure><img src="assets/src3.jpg" alt="머리끝에 바르는 장면" loading="lazy"><figcaption>바르기</figcaption></figure>
-    <figure><img src="assets/src4.jpg" alt="머리카락을 물로 헹구는 장면" loading="lazy"><figcaption>헹구기</figcaption></figure>
-    <div class="ar" aria-hidden="true">→</div>
-    <div class="v"><video src="assets/fino.mp4" poster="assets/fino.jpg" controls playsinline preload="none"></video></div>
-  </div>
-
+</div>
+<div class="w" id="fix">
   <h3 class="st">헤어팩 릴스, 헹구는 장면을 이렇게 고쳤습니다</h3>
   <ol class="try">
     <li><h3>손이 세 개로 나왔습니다</h3><p>첫 결과에서는 두 손이 머리를 잡고 있는데, 또 다른 손이 샤워기를 들고 있었습니다.</p></li>
-    <li><h3>지시문을 고쳤습니다</h3><p>"한 사람의 손 두 개만"이라고 쓰고, 오른손과 왼손이 할 일을 따로 적었습니다.</p></li>
+    <li><h3>지시문을 고쳤습니다</h3><p>“한 사람의 손 두 개만”이라고 쓰고, 오른손과 왼손이 할 일을 따로 적었습니다.</p></li>
     <li><h3>손을 빼는 방법을 골랐습니다</h3><p>AI는 손이 많을수록 자주 틀립니다. 물줄기와 머리끝만 보이게 바꿔서 완성했습니다.</p></li>
   </ol>
+</div></section>
 
-  <h3 class="st line">휩드 릴스, 마지막 장면을 이렇게 골랐습니다</h3>
-  <div class="qc">
-    <figure><img src="assets/fix_before.jpg" alt="휩드 팩클렌저 4종과 모델. 자막은 저장해 두고 꺼내 보기요, 노란 튜브의 제품 이름이 깨져 있음" loading="lazy"><figcaption>고르지 않은 장면<span>어색한 자막, 깨진 제품 이름</span></figcaption></figure>
-    <figure><img src="assets/fix_after.jpg" alt="휩드 팩클렌저 4종. 자막은 내 피부 고민부터 고르세요, 아래에 저장 버튼 하나" loading="lazy"><figcaption>완성본에 쓴 장면<span>자연스러운 자막, 저장 버튼 하나</span></figcaption></figure>
-    <div><ul>
-      <li><b>자막</b><span>왼쪽은 "꺼내 보기요"라고 어색하게 나왔습니다. 자막이 자연스러운 오른쪽을 골랐습니다.</span></li>
-      <li><b>제품 이름</b><span>왼쪽은 노란 튜브의 이름이 깨졌습니다. 오른쪽은 이름이 읽히지만 초록 튜브의 라벨은 아직 뭉개져 있습니다. 지금은 공식 제품 사진을 함께 넣어 만듭니다.</span></li>
-      <li><b>저장 버튼</b><span>오른쪽 장면에 버튼이 두 번 나와서 하나를 지웠습니다.</span></li>
-    </ul></div>
+<section class="s" id="trend" style="padding-top:0"><div class="w">
+  <h2>뷰티 트렌드 리서치: <span style="display:inline-block">소식을 모아 점수로 거릅니다</span></h2>
+  <p class="lead">Claude Code로 만든 수집 도구가 뷰티 매체와 식약처 등 11곳의 새 글을 모으고, 5가지 기준으로 점수를 매깁니다.</p>
+  <div class="tr">
+    <div>
+      <ol class="fn">
+        <li><b>943건</b><span>15일 동안 모은 소식, 겹친 글 제외</span><i style="--w:100%"></i></li>
+        <li><b>76건</b><span>점수가 높아 추천에 오른 소식</span><i style="--w:8.06%"></i></li>
+        <li><b>9편</b><span>추천에서 골라 만든 카드뉴스</span><i style="--w:.95%"></i></li>
+      </ol>
+      <div class="sc">
+        <h3><small>점수표 예시, 2026.11.17 추천 4위</small>원씽 병풀 밤 크림 출시 소식, 22점 / 25점</h3>
+        <ul>
+          <li><b>5</b><i style="--n:5"></i>고객 관심도</li>
+          <li><b>5</b><i style="--n:5"></i>한 장 요약</li>
+          <li><b>3</b><i style="--n:3"></i>이미지로 표현</li>
+          <li><b>4</b><i style="--n:4"></i>사실 확인</li>
+          <li><b>5</b><i style="--n:5"></i>시의성</li>
+        </ul>
+        <p>점수는 순서를 정하는 참고 자료입니다. 9편 가운데 점수 1위였던 소식은 1편뿐이고, 나머지는 2~6위에서 골랐습니다.</p>
+      </div>
+    </div>
+    <figure><img src="assets/trend_card.jpg" alt="찬 바람에 예민해졌다면? 병풀 밤 크림 카드뉴스 표지" loading="lazy"><figcaption>이 소식으로 만든 카드뉴스 표지. 출시 소식을 ‘찬 바람에 예민해진 날’이라는 고민으로 바꿨습니다.</figcaption></figure>
   </div>
+  <p class="note">2026.11.05~12.21 가운데 도구를 돌린 15일의 기록입니다. 점수는 키워드로 매긴 1차 점수입니다.</p>
 </div></section>
 
 <section class="s" id="sns" style="padding-top:0"><div class="w split">
-  <header><h2>직접 운영하는<br>뷰티 계정</h2><p>@weekly.beauty.recipe는 화장품을 요리 레시피처럼 쉽게 풀어 주는 계정입니다. 주 3회 게시를 기준으로 운영합니다.</p><a class="more" style="font-size:18px;margin-top:22px" href="https://www.instagram.com/weekly.beauty.recipe/" target="_blank" rel="noopener">인스타그램 보기</a></header>
+  <header><h2>직접 운영하는<br>뷰티 계정</h2><p>@weekly.beauty.recipe는 화장품을 요리 레시피처럼 쉽게 풀어 주는 계정입니다. 주 3회 게시를 기준으로 운영합니다. 성분과 가격은 출처를 다시 확인합니다.</p><a class="more" style="font-size:18px;margin-top:22px" href="https://www.instagram.com/weekly.beauty.recipe/" target="_blank" rel="noopener">인스타그램 보기</a></header>
   <div>
     <ul class="cards" id="r2" aria-label="카드뉴스 목록"></ul>
-    <ol class="try" style="margin-top:44px">
-      <li><h3>찾기</h3><p>Claude Code가 뷰티 소식을 모으고 점수를 매깁니다. 마지막 선택은 제가 합니다.</p></li>
-      <li><h3>만들기</h3><p>원고와 카드 이미지를 자동으로 만들고, 필요한 그림은 ChatGPT로 만듭니다. 1편에 약 20분 걸립니다.</p></li>
-      <li><h3>확인하기</h3><p>성분과 가격은 출처를 다시 확인합니다. AI로 만든 그림에는 AI 생성이라고 적습니다.</p></li>
-    </ol>
   </div>
 </div></section>
 
@@ -818,6 +900,16 @@ footer h2{color:#fff}footer .f{border-top-color:#ffffff33;color:#cfe2d5}
     <li><h3>2개월, 함께 만들기</h3><p>고객 유형별 영상을 첫 3초만 바꿔 만들고, 3초 재생률과 저장 수로 비교하겠습니다.</p></li>
     <li><h3>3개월, 한 건을 끝까지</h3><p>콘텐츠 하나를 기획부터 결과 정리까지 맡고, 반응이 좋았던 첫 장면을 다음 작업에 쓰겠습니다.</p></li>
   </ul>
+  <h3 class="vt" id="plan4">고객 3명에게 맞춘 4주 운영 계획</h3>
+  <p class="lead">한 주에 고객 한 명에게만 말하고, 주마다 볼 숫자를 하나로 정했습니다. 같은 영상을 인스타그램과 틱톡에 올리고 숫자는 따로 셉니다.</p>
+  <ul class="wk">
+    <li style="--bg:#dbecc9;--c:#1c6b3c"><h3>1주 차<small>김하늘, 지성·복합성</small></h3><ol><li><b>월</b>릴스 A안, 거품부터 보여 주기</li><li><b>수</b>릴스 B안, 번들거리는 날의 고민</li><li><b>금</b>광고 이미지 A/B</li></ol><p class="see"><span>볼 숫자</span><b>릴스 3초 재생률</b></p></li>
+    <li style="--bg:#d6e9f3;--c:#1d5c7c"><h3>2주 차<small>이수정, 아들 대신 사는 엄마</small></h3><ol><li><b>월</b>톡으로 보내는 15초 세안법</li><li><b>수</b>세안 3단계 이미지</li><li class="new"><b>금</b>릴스 “사다 준 폼, 아이가 쓰고 있나요?”</li></ol><p class="see"><span>볼 숫자</span><b>공유 수</b></p></li>
+    <li style="--bg:#efe5d6;--c:#7a5327"><h3>3주 차<small>박서연, 건성·민감성</small></h3><ol><li><b>월</b>카드뉴스 8장, 당길 때 줄이는 횟수</li><li><b>수</b>손에 힘 빼는 15초 영상</li><li class="new"><b>금</b>릴스 “새 폼 쓰는 날은 조심스럽죠?”</li></ol><p class="see"><span>볼 숫자</span><b>저장 수</b></p></li>
+    <li style="--bg:#eceeea;--c:#33443b"><h3>4주 차<small>반응이 좋았던 고객</small></h3><ol><li class="new"><b>월</b>가장 오래 본 첫 장면으로 새 릴스</li><li class="new"><b>수</b>댓글 질문에 답하는 카드뉴스</li><li class="new"><b>금</b>한 달 결과 정리, 다음 달에 바꿀 것 하나</li></ol><p class="see"><span>볼 숫자</span><b>1주 차와 같은 숫자로 비교</b></p></li>
+  </ul>
+  <p class="key"><span>시안을 만들어 둔 것</span><span>새로 만들 것</span></p>
+  <p class="note">지원용으로 세운 계획이며 블랑네이처의 실제 일정이 아닙니다. 입사하면 지금 채널의 숫자를 먼저 보고 고치겠습니다.</p>
 </div></section>
 
 <section class="s me"><div class="w split">
@@ -1001,6 +1093,11 @@ document.querySelectorAll(".fit,.mom").forEach(b=>{
  bs.forEach((b,k)=>b.tabIndex=k===0?0:-1);
  if(!calm)new IntersectionObserver(es=>es.forEach(e=>{seen=e.isIntersecting;seen?v.play().catch(()=>{}):v.pause()}),{threshold:.3}).observe(v);
 }
+
+// 안에 넣은 캐러셀 도구: 높이를 맞추고, 고른 제품을 새 창으로 이어 준다
+addEventListener("message",e=>{const f=document.getElementById("tool"),d=e.data&&e.data.carousel;if(!d||e.source!==f.contentWindow)return;
+  if(d.h>200&&d.h<4000)f.style.height=d.h+2+"px";
+  if(/^\?p=\w+&w=\w+&s=\w+$/.test(d.q))document.getElementById("toolAll").href="carousel-tool.html"+d.q});
 </script>
 </body>
 </html>

@@ -37,6 +37,22 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </td>
 </tr><tr>
 <td align="center" width="50%" valign="top">
+<a href="https://github.com/qorrkdud/qorrkdud/tree/main/portfolio/blancnature"><img src="assets/blancnature.svg" height="220"/></a>
+<h3>블랑네이처 AI 콘텐츠 포트폴리오</h3><p>클렌징폼 리뷰에서 찾은 고객 3명에게 맞춘 릴스 A/B·광고·상세페이지·카드뉴스, 제품만 고르면 카드 5장이 나오는 도구 (브랜드와 관계없는 개인 작업)</p>
+<img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20Video-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/qorrkdud/tree/main/portfolio/blancnature"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://sowongil-team05.vercel.app/"><img src="assets/sowongil.svg" height="220"/></a>
+<h3>소원길 · 팀 프로젝트</h3><p>사주에서 부족한 기운을 찾아 충청 명소를 추천하는 서비스 (4인 팀)<br/>맡은 일: 화면·통합, 한 달 뒤 편지와 AI 답장 서버, 고민별 문구와 웹툰 첫 컷<br/>AI 답장은 공개 사이트에 아직 연결 전입니다</p>
+<img src="https://img.shields.io/badge/Team%20Project-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Claude%20API-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/JavaScript-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/LLM-Academy/llm-01-p2-team05"><img src="https://img.shields.io/badge/Team%20Repo-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://sowongil-team05.vercel.app/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
 <a href="https://qorrkdud.github.io/#cardnews"><img src="https://qorrkdud.github.io/works/cardnews/2026-12-02_01_cover.png" height="220"/></a>
 <h3>뷰티 카드뉴스 자동 생성 봇</h3><p>소재 수집 → 페르소나 주제 선정 → 문구 → 카드 렌더링 자동화, 카드 25장</p>
 <img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/PowerShell-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/HTML%20Template-6E8466?style=flat-square"/>
@@ -98,9 +114,17 @@ Claude Code로 카드뉴스·캐러셀 제작을 자동화하고, AI 영상 도�
 </td>
 </tr><tr>
 <td align="center" width="50%" valign="top">
+<a href="https://github.com/qorrkdud/cardnews-bot/tree/main/skills"><img src="assets/agents.svg" height="220"/></a>
+<h3>AI 에이전트 19개</h3><p>리뷰·광고 분석, 첫 3초 문구, 캐러셀, AI 이미지 검수까지 Claude Code 스킬로 만든 작업 도우미</p>
+<img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Short--form-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/cardnews-bot/tree/main/skills"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/qorrkdud/qorrkdud#%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%82%AC"><img src="https://img.shields.io/badge/%EB%AA%A9%EB%A1%9D%20%EB%B3%B4%EA%B8%B0-6E8466?style=for-the-badge&logo=claude&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/resume.svg" height="220"/></a>
-<h3>뷰티 콘텐츠 마케터 · BM 이력서</h3><p>텐스 BM 지원용 · 센슬뷰티 지원용 · 오프뷰티 지원용 · 마케터 공통 · 자소서 없는 버전, Word 파일 5종</p>
-<img src="https://img.shields.io/badge/Resume-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Word-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/5%20Versions-6E8466?style=flat-square"/>
+<h3>뷰티 콘텐츠 마케터 · BM 이력서</h3><p>블랑네이처 지원용 · 텐스 BM 지원용 · 센슬뷰티 지원용 · 오프뷰티 지원용 · 마케터 공통 · 자소서 없는 버전, Word 파일 6종</p>
+<img src="https://img.shields.io/badge/Resume-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Word-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/6%20Versions-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://raw.githubusercontent.com/qorrkdud/qorrkdud/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EB%B0%B1%EA%B0%80%EC%98%81_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EC%98%A4%ED%94%84%EB%B7%B0%ED%8B%B0.docx"><img src="https://img.shields.io/badge/%EC%98%A4%ED%94%84%EB%B7%B0%ED%8B%B0-6E8466?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>

@@ -17,29 +17,6 @@
 <a href="https://x.com/weekly_recipe"><img src="https://img.shields.io/badge/X-6E8466?style=for-the-badge&logo=x&logoColor=white" alt="X @weekly_recipe"/></a>
 
 
-## Now
-
-지금 직접 운영하고 있는 계정이에요. (2026.12.28 기준)
-
-<table>
-<tr>
-<td align="center" width="50%" valign="top">
-<a href="https://www.instagram.com/weekly.beauty.recipe/"><img src="assets/ig-retinol-cover.png" height="220"/></a>
-<h3>인스타그램 @weekly.beauty.recipe</h3><p>피부 고민별 제품을 '고민·원리·재료·바르기' 레시피로 푸는 카드뉴스와 퀴즈형 릴스<br/>최근: 레티놀 처음이라면 — '레티놀 세럼'의 기능성 주성분은 상자 아래 작은 글씨에 (12/28)</p>
-<img src="https://img.shields.io/badge/Card%20News-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Reels-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Since%202026.11-6E8466?style=flat-square"/>
-<br/><br/>
-<a href="https://www.instagram.com/weekly.beauty.recipe/"><img src="https://img.shields.io/badge/Instagram-6E8466?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</td>
-<td align="center" width="50%" valign="top">
-<a href="https://x.com/weekly_recipe"><img src="assets/x-cart-01.png" height="220"/></a>
-<h3>X @weekly_recipe</h3><p>인스타그램과 콘셉트를 나눈 채널. 올리브영 장바구니에서 겹치는 것·빠진 것·빼도 되는 것을 빨간 펜으로 짚는 '장바구니 첨삭'을 매일 낮 12:30에 연재하고, 저녁 9시에는 인스타 카드뉴스에 나온 성분 하나를 '오늘의 성분'으로 두세 줄 정리<br/>지금 '처음 5명' 첨삭 신청을 받고 있어요</p>
-<img src="https://img.shields.io/badge/Cart%20Review-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Ingredients-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Since%202026.12-6E8466?style=flat-square"/>
-<br/><br/>
-<a href="https://x.com/weekly_recipe"><img src="https://img.shields.io/badge/X-6E8466?style=for-the-badge&logo=x&logoColor=white"/></a>
-</td>
-</tr>
-</table>
-
 ## Projects
 
 ### Portfolio
@@ -60,6 +37,29 @@
 <img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Product%20Planning-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/AI%20Agent-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://qorrkdud.github.io/works/claude/tense-bm/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+</tr>
+</table>
+
+### Now
+
+지금 직접 운영하고 있는 계정이에요. (2026.12.28 기준)
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://www.instagram.com/weekly.beauty.recipe/"><img src="assets/ig-retinol-cover.png" height="220"/></a>
+<h3>인스타그램 @weekly.beauty.recipe</h3><p>피부 고민별 제품을 '고민·원리·재료·바르기' 레시피로 푸는 카드뉴스와 퀴즈형 릴스<br/>최근: 레티놀 처음이라면 — '레티놀 세럼'의 기능성 주성분은 상자 아래 작은 글씨에 (12/28)</p>
+<img src="https://img.shields.io/badge/Card%20News-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Reels-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Since%202026.11-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://www.instagram.com/weekly.beauty.recipe/"><img src="https://img.shields.io/badge/Instagram-6E8466?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://x.com/weekly_recipe"><img src="assets/x-cart-01.png" height="220"/></a>
+<h3>X @weekly_recipe</h3><p>인스타그램과 콘셉트를 나눈 채널. 올리브영 장바구니에서 겹치는 것·빠진 것·빼도 되는 것을 빨간 펜으로 짚는 '장바구니 첨삭'을 매일 낮 12:30에 연재하고, 저녁 9시에는 인스타 카드뉴스에 나온 성분 하나를 '오늘의 성분'으로 두세 줄 정리<br/>지금 '처음 5명' 첨삭 신청을 받고 있어요</p>
+<img src="https://img.shields.io/badge/Cart%20Review-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Ingredients-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Since%202026.12-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://x.com/weekly_recipe"><img src="https://img.shields.io/badge/X-6E8466?style=for-the-badge&logo=x&logoColor=white"/></a>
 </td>
 </tr>
 </table>

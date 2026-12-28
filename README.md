@@ -182,8 +182,8 @@
 <tr>
 <td align="center" valign="top">
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="assets/resume.svg" height="220"/></a>
-<h3>뷰티 콘텐츠 마케터 · BM 이력서</h3><p>콘텐츠 마케터 · BM 직무별 이력서 6종, Word 파일</p>
-<img src="https://img.shields.io/badge/Resume-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Word-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/6%20Versions-6E8466?style=flat-square"/>
+<h3>뷰티 콘텐츠 마케터 · BM 이력서</h3><p>콘텐츠 마케터 · BM 직무별 이력서 7종, Word 파일</p>
+<img src="https://img.shields.io/badge/Resume-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Word-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/7%20Versions-6E8466?style=flat-square"/>
 <br/><br/>
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/%EC%9D%B4%EB%A0%A5%EC%84%9C"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://raw.githubusercontent.com/qorrkdud/qorrkdud/main/%EC%9D%B4%EB%A0%A5%EC%84%9C/%EB%B0%B1%EA%B0%80%EC%98%81_%EC%9D%B4%EB%A0%A5%EC%84%9C_%EB%A7%88%EC%BC%80%ED%84%B0%EA%B3%B5%ED%86%B5.docx"><img src="https://img.shields.io/badge/%EC%BD%98%ED%85%90%EC%B8%A0%20%EB%A7%88%EC%BC%80%ED%84%B0-6E8466?style=for-the-badge&logo=microsoftword&logoColor=white"/></a>

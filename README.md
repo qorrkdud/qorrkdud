@@ -41,6 +41,7 @@
 </tr>
 </table>
 
+<!-- NOW:START -->
 ### Now
 
 지금 직접 운영하고 있는 계정이에요. (2026.12.28 기준)
@@ -63,6 +64,7 @@
 </td>
 </tr>
 </table>
+<!-- NOW:END -->
 
 ### Content Projects
 

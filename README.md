@@ -195,6 +195,17 @@
 <a href="https://qorrkdud.github.io/works/hook-tracker/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
 </tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/review-keywords/"><img src="review-keywords/docs/screenshot.jpg" height="220"/></a>
+<h3>리뷰 키워드 분석기</h3><p>화장품 리뷰를 붙여 넣거나 CSV로 올리면 좋은 점·불만 키워드 16가지를 세어 순위로 보여 주고, 그 말이 나온 리뷰 문장을 모아 주는 도구. "안 당겨요"처럼 부정한 말은 세지 않음 (개인 작업)</p>
+<img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/JavaScript-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Review%20Analysis-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/qorrkdud/tree/main/review-keywords"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://qorrkdud.github.io/works/review-keywords/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td width="50%"></td>
+</tr>
 </table>
 
 ### Team & School Projects

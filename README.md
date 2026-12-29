@@ -177,6 +177,16 @@
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/ad-checker"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://qorrkdud.github.io/works/ad-checker/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+</tr><tr>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/ingredient-checker/"><img src="ingredient-checker/docs/screenshot.jpg" height="220"/></a>
+<h3>전성분 분석기</h3><p>전성분을 붙여 넣으면 식약처 고시 기능성 주성분과 주의 성분(알레르기 유발 성분, 사용 한도·사용 금지 원료)을 찾아 쓸 수 있는 효능 표현과 확인할 점을 알려 주는 도구. 고시 원문으로 정리한 성분 121개 (개인 작업)</p>
+<img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/JavaScript-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Ingredient%20Analysis-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/qorrkdud/tree/main/ingredient-checker"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://qorrkdud.github.io/works/ingredient-checker/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 

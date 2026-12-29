@@ -268,9 +268,9 @@
 
 <div align="left">
 
-<img src="assets/section-skills.svg" alt="04 CLAUDE CODE SKILLS"/>
+<img src="assets/section-skills.svg" alt="CLAUDE CODE SKILLS"/>
 
-### 클로드 코드 스킬
+## 클로드 코드 스킬
 
 직접 만든 스킬 19개를 종류별로 모았습니다. 종류를 눌러 펼쳐 보세요. 전체 안내는 <a href="https://github.com/qorrkdud/cardnews-bot/tree/main/skills">스킬 폴더</a>에 있습니다.
 

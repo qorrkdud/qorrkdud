@@ -169,6 +169,13 @@
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/portfolio/blancnature"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://qorrkdud.github.io/works/blancnature/carousel-tool.html"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/qorrkdud/qorrkdud/tree/main/ad-checker"><img src="ad-checker/docs/screenshot.jpg" height="220"/></a>
+<h3>화장품 광고 문구 검사기</h3><p>캡션·대본을 붙여 넣으면 쓰면 안 되는 표현(금지)과 근거가 필요한 표현(조건부)을 찾아 이유와 바꿔 쓸 문구까지 알려 주는 도구. 식약처 지침과 대한화장품협회 2025 해설서를 대조해 만든 규칙 60개 (개인 작업)</p>
+<img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/JavaScript-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/Ad%20Compliance-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/qorrkdud/tree/main/ad-checker"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+</td>
 </tr>
 </table>
 

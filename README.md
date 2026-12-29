@@ -186,7 +186,14 @@
 <a href="https://github.com/qorrkdud/qorrkdud/tree/main/ingredient-checker"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://qorrkdud.github.io/works/ingredient-checker/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 </td>
-<td width="50%"></td>
+<td align="center" width="50%" valign="top">
+<a href="https://qorrkdud.github.io/works/hook-tracker/"><img src="hook-tracker/docs/screenshot.jpg" height="220"/></a>
+<h3>훅 성과 기록장</h3><p>릴스 첫 문구와 카드뉴스 표지 문구를 7가지 유형으로 자동 분류해 3초 재생률·저장률·공유율을 비교하고, A안·B안 차이가 우연인지 확인하는 도구. 카드뉴스 봇 폴더를 불러와 기록을 채움 (개인 작업)</p>
+<img src="https://img.shields.io/badge/Claude%20Code-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/JavaScript-6E8466?style=flat-square"/> <img src="https://img.shields.io/badge/A%2FB%20Test-6E8466?style=flat-square"/>
+<br/><br/>
+<a href="https://github.com/qorrkdud/qorrkdud/tree/main/hook-tracker"><img src="https://img.shields.io/badge/Folder-2F3F2B?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://qorrkdud.github.io/works/hook-tracker/"><img src="https://img.shields.io/badge/Demo-6E8466?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+</td>
 </tr>
 </table>
 
